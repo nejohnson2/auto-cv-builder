@@ -1,0 +1,29 @@
+Research Scientist, Model Evaluation - Anthropic
+
+About Anthropic
+Anthropic is an AI safety company that builds reliable, interpretable, and steerable AI systems. We are one of the leading developers of large language models and are committed to the responsible development of AI.
+
+About the Role
+We're looking for a Research Scientist to join our evaluation team. You'll design and implement rigorous evaluation frameworks for large language models, with a focus on measuring reliability, truthfulness, and potential failure modes. This role sits at the intersection of ML research and AI safety.
+
+Responsibilities
+- Design and implement evaluation benchmarks and methodologies for LLMs
+- Conduct research on model behavior, including truthfulness, calibration, and epistemic properties
+- Publish findings at top ML venues (NeurIPS, ICML, ICLR, AAAI)
+- Collaborate with other research teams to integrate evaluation insights into model development
+- Build and maintain evaluation infrastructure and data pipelines
+
+Requirements
+- PhD in computer science, machine learning, statistics, or a related quantitative field
+- Track record of research publications at top ML venues
+- Strong programming skills in Python
+- Experience with large language model evaluation or related areas
+- Ability to work independently and drive research projects to completion
+
+Nice to Have
+- Experience with applied ML in real-world settings
+- Background in AI safety, alignment, or interpretability research
+- Experience building and deploying ML systems at scale
+- Familiarity with RAG systems, agent evaluation, or LLM benchmarking
+
+Location: San Francisco or Remote (US)
